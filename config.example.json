@@ -1,0 +1,32 @@
+{
+  "_readme": "Copy this file to config.json and replace the sample brand, competitors, prompts and facts with your own. Acme Social and the brands below are made up.",
+  "brand": {
+    "name": "Acme Social",
+    "aliases": ["acme social", "acmesocial"],
+    "domains": ["acmesocial.example"]
+  },
+  "competitors": {
+    "Brand A": ["brand a", "branda.example"],
+    "Brand B": ["brand b", "brandb.example"],
+    "Brand C": ["brand c"],
+    "Brand D": ["brand d"],
+    "Brand E": ["brand e"]
+  },
+  "engines": ["CHATGPT", "GEMINI", "GOOGLE"],
+  "runs_per_prompt": 5,
+  "country": "US",
+  "prompts": [
+    "best social media scheduling tool for small agencies",
+    "cheapest social media management tool with a client approval workflow",
+    "social media tool with a shared inbox for comments and DMs",
+    "best social media tool for posting to many accounts at once",
+    "is Acme Social good for agencies"
+  ],
+  "facts": {
+    "_source": "Your own pricing and product pages. Update these whenever prices change, including sale prices that are live during the run.",
+    "prices_usd": [0, 15, 35, 85],
+    "counts": [
+      {"label": "supported networks", "value": 10, "words": ["platforms", "networks", "channels"], "qualifiers": ["social"]}
+    ]
+  }
+}

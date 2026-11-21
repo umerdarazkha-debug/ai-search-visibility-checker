@@ -1,0 +1,18 @@
+# your data stays local
+raw/
+results/
+cache/
+gsc/
+config.json
+*.log
+
+# secrets
+.env
+.env.*
+env
+*.env
+
+# python / os
+__pycache__/
+*.pyc
+.DS_Store
