@@ -1,0 +1,620 @@
+{
+ "summary": {
+  "run": "sample",
+  "brand": "Acme Social",
+  "answers": 75,
+  "prompts": 5,
+  "runs_per_prompt": 5,
+  "mention_rate": 53,
+  "cited_rate": 16,
+  "first_rate": 31,
+  "mixed_cells": 11,
+  "cells": 15,
+  "by_engine": {
+   "CHATGPT": {
+    "answers": 25,
+    "mention_rate": 56,
+    "cited_rate": 12,
+    "first_rate": 32
+   },
+   "GEMINI": {
+    "answers": 25,
+    "mention_rate": 60,
+    "cited_rate": 24,
+    "first_rate": 28
+   },
+   "GOOGLE": {
+    "answers": 25,
+    "mention_rate": 44,
+    "cited_rate": 12,
+    "first_rate": 32
+   }
+  },
+  "competitor_rate": {
+   "Brand A": 84,
+   "Brand B": 72,
+   "Brand C": 55,
+   "Brand D": 44,
+   "Brand E": 21
+  },
+  "fact_flags": 6,
+  "gap_pages": 6,
+  "note": "Sample data. Every brand, answer, page and number in this report is made up to show the format."
+ },
+ "cells": [
+  {
+   "prompt": "best social media scheduling tool for small agencies",
+   "engine": "CHATGPT",
+   "runs": 5,
+   "mentioned": 4,
+   "cited": 2,
+   "first": 1,
+   "avg_rank": 2.8,
+   "mixed": true,
+   "competitors": {
+    "Brand A": 5,
+    "Brand B": 3,
+    "Brand C": 2,
+    "Brand D": 2
+   },
+   "google_rank": null,
+   "fact_flags": [
+    {
+     "type": "price",
+     "claim": "$45",
+     "sentence": "- **Acme Social**: plans start at $45 a month.",
+     "run": 1
+    }
+   ],
+   "sample": "Here are good options for \"best social media scheduling tool for small agencies\":\n\n- **Brand A**: the best known option, with deep analytics.\n- **Brand C**: strong reporting for larger teams.\n- **Brand B**: simple scheduling with a free tier.\n- **Acme Social**: plans start at $45 a month."
+  },
+  {
+   "prompt": "best social media scheduling tool for small agencies",
+   "engine": "GEMINI",
+   "runs": 5,
+   "mentioned": 3,
+   "cited": 1,
+   "first": 0,
+   "avg_rank": 2.7,
+   "mixed": true,
+   "competitors": {
+    "Brand B": 5,
+    "Brand C": 5,
+    "Brand A": 4,
+    "Brand D": 3,
+    "Brand E": 1
+   },
+   "google_rank": null,
+   "fact_flags": [
+    {
+     "type": "price",
+     "claim": "$45",
+     "sentence": "- **Acme Social**: plans start at $45 a month.",
+     "run": 1
+    }
+   ],
+   "sample": "Here are good options for \"best social media scheduling tool for small agencies\":\n\n- **Brand C**: strong reporting for larger teams.\n- **Brand A**: the best known option, with deep analytics.\n- **Acme Social**: plans start at $45 a month.\n- **Brand B**: simple scheduling with a free tier."
+  },
+  {
+   "prompt": "best social media scheduling tool for small agencies",
+   "engine": "GOOGLE",
+   "runs": 5,
+   "mentioned": 1,
+   "cited": 0,
+   "first": 1,
+   "avg_rank": 1.0,
+   "mixed": true,
+   "competitors": {
+    "Brand A": 5,
+    "Brand B": 5,
+    "Brand E": 3,
+    "Brand D": 1
+   },
+   "google_rank": 5,
+   "fact_flags": [],
+   "sample": "Here are good options for \"best social media scheduling tool for small agencies\":\n\n- **Brand A**: the best known option, with deep analytics.\n- **Brand B**: simple scheduling with a free tier."
+  },
+  {
+   "prompt": "best social media tool for posting to many accounts at once",
+   "engine": "CHATGPT",
+   "runs": 5,
+   "mentioned": 2,
+   "cited": 0,
+   "first": 1,
+   "avg_rank": 1.5,
+   "mixed": true,
+   "competitors": {
+    "Brand A": 5,
+    "Brand B": 3,
+    "Brand C": 3,
+    "Brand D": 1,
+    "Brand E": 1
+   },
+   "google_rank": null,
+   "fact_flags": [
+    {
+     "type": "supported networks",
+     "claim": "6 social platforms",
+     "sentence": "- **Acme Social**: connects to 6 social platforms.",
+     "run": 1
+    },
+    {
+     "type": "supported networks",
+     "claim": "6 social platforms",
+     "sentence": "- **Acme Social**: connects to 6 social platforms.",
+     "run": 4
+    }
+   ],
+   "sample": "Here are good options for \"best social media tool for posting to many accounts at once\":\n\n- **Acme Social**: connects to 6 social platforms.\n- **Brand C**: strong reporting for larger teams.\n- **Brand A**: the best known option, with deep analytics."
+  },
+  {
+   "prompt": "best social media tool for posting to many accounts at once",
+   "engine": "GEMINI",
+   "runs": 5,
+   "mentioned": 3,
+   "cited": 1,
+   "first": 1,
+   "avg_rank": 2.3,
+   "mixed": true,
+   "competitors": {
+    "Brand D": 4,
+    "Brand A": 3,
+    "Brand B": 3,
+    "Brand C": 3,
+    "Brand E": 1
+   },
+   "google_rank": null,
+   "fact_flags": [],
+   "sample": "Here are good options for \"best social media tool for posting to many accounts at once\":\n\n- **Brand C**: strong reporting for larger teams.\n- **Acme Social**: good for agencies that post to many client accounts.\n- **Brand D**: visual planner, popular with creators."
+  },
+  {
+   "prompt": "best social media tool for posting to many accounts at once",
+   "engine": "GOOGLE",
+   "runs": 5,
+   "mentioned": 3,
+   "cited": 1,
+   "first": 1,
+   "avg_rank": 2.0,
+   "mixed": true,
+   "competitors": {
+    "Brand A": 5,
+    "Brand B": 4,
+    "Brand D": 3,
+    "Brand C": 1
+   },
+   "google_rank": 7,
+   "fact_flags": [],
+   "sample": "Here are good options for \"best social media tool for posting to many accounts at once\":\n\n- **Brand D**: visual planner, popular with creators.\n- **Acme Social**: supports 10 social networks and bulk scheduling.\n- **Brand A**: the best known option, with deep analytics."
+  },
+  {
+   "prompt": "cheapest social media management tool with a client approval workflow",
+   "engine": "CHATGPT",
+   "runs": 5,
+   "mentioned": 0,
+   "cited": 0,
+   "first": 0,
+   "avg_rank": null,
+   "mixed": false,
+   "competitors": {
+    "Brand A": 4,
+    "Brand B": 3,
+    "Brand C": 2,
+    "Brand D": 1
+   },
+   "google_rank": null,
+   "fact_flags": [],
+   "sample": "Here are good options for \"cheapest social media management tool with a client approval workflow\":\n\n- **Brand B**: simple scheduling with a free tier.\n- **Brand A**: the best known option, with deep analytics."
+  },
+  {
+   "prompt": "cheapest social media management tool with a client approval workflow",
+   "engine": "GEMINI",
+   "runs": 5,
+   "mentioned": 2,
+   "cited": 0,
+   "first": 0,
+   "avg_rank": 2.5,
+   "mixed": true,
+   "competitors": {
+    "Brand B": 5,
+    "Brand A": 4,
+    "Brand D": 4,
+    "Brand C": 2,
+    "Brand E": 1
+   },
+   "google_rank": null,
+   "fact_flags": [
+    {
+     "type": "supported networks",
+     "claim": "6 social platforms",
+     "sentence": "- **Acme Social**: connects to 6 social platforms.",
+     "run": 2
+    }
+   ],
+   "sample": "Here are good options for \"cheapest social media management tool with a client approval workflow\":\n\n- **Brand B**: simple scheduling with a free tier.\n- **Brand A**: the best known option, with deep analytics.\n- **Brand D**: visual planner, popular with creators.\n- **Brand C**: strong reporting for larger teams."
+  },
+  {
+   "prompt": "cheapest social media management tool with a client approval workflow",
+   "engine": "GOOGLE",
+   "runs": 5,
+   "mentioned": 1,
+   "cited": 0,
+   "first": 1,
+   "avg_rank": 1.0,
+   "mixed": true,
+   "competitors": {
+    "Brand A": 4,
+    "Brand B": 3,
+    "Brand C": 3,
+    "Brand E": 3,
+    "Brand D": 1
+   },
+   "google_rank": 4,
+   "fact_flags": [],
+   "sample": "Here are good options for \"cheapest social media management tool with a client approval workflow\":\n\n- **Brand A**: the best known option, with deep analytics.\n- **Brand E**: cheap, but fewer integrations."
+  },
+  {
+   "prompt": "is Acme Social good for agencies",
+   "engine": "CHATGPT",
+   "runs": 5,
+   "mentioned": 5,
+   "cited": 0,
+   "first": 5,
+   "avg_rank": 1.0,
+   "mixed": false,
+   "competitors": {
+    "Brand A": 5,
+    "Brand B": 3,
+    "Brand C": 3,
+    "Brand D": 1,
+    "Brand E": 1
+   },
+   "google_rank": null,
+   "fact_flags": [
+    {
+     "type": "price",
+     "claim": "$45",
+     "sentence": "- **Acme Social**: plans start at $45 a month.",
+     "run": 4
+    }
+   ],
+   "sample": "Here are good options for \"is Acme Social good for agencies\":\n\n- **Brand A**: the best known option, with deep analytics.\n- **Brand C**: strong reporting for larger teams.\n- **Acme Social**: supports 10 social networks and bulk scheduling."
+  },
+  {
+   "prompt": "is Acme Social good for agencies",
+   "engine": "GEMINI",
+   "runs": 5,
+   "mentioned": 5,
+   "cited": 3,
+   "first": 5,
+   "avg_rank": 1.0,
+   "mixed": false,
+   "competitors": {
+    "Brand C": 4,
+    "Brand A": 3,
+    "Brand B": 2,
+    "Brand D": 2,
+    "Brand E": 1
+   },
+   "google_rank": null,
+   "fact_flags": [],
+   "sample": "Here are good options for \"is Acme Social good for agencies\":\n\n- **Brand B**: simple scheduling with a free tier.\n- **Brand A**: the best known option, with deep analytics.\n- **Brand D**: visual planner, popular with creators.\n- **Acme Social**: approval workflow and a shared inbox, plans from $15 a month."
+  },
+  {
+   "prompt": "is Acme Social good for agencies",
+   "engine": "GOOGLE",
+   "runs": 5,
+   "mentioned": 5,
+   "cited": 2,
+   "first": 5,
+   "avg_rank": 1.0,
+   "mixed": false,
+   "competitors": {
+    "Brand A": 5,
+    "Brand B": 3,
+    "Brand C": 3,
+    "Brand D": 1,
+    "Brand E": 1
+   },
+   "google_rank": 7,
+   "fact_flags": [],
+   "sample": "Here are good options for \"is Acme Social good for agencies\":\n\n- **Brand C**: strong reporting for larger teams.\n- **Brand B**: simple scheduling with a free tier.\n- **Acme Social**: supports 10 social networks and bulk scheduling.\n- **Brand E**: cheap, but fewer integrations.\n- **Brand A**: the best known option, with deep analytics."
+  },
+  {
+   "prompt": "social media tool with a shared inbox for comments and DMs",
+   "engine": "CHATGPT",
+   "runs": 5,
+   "mentioned": 3,
+   "cited": 1,
+   "first": 1,
+   "avg_rank": 2.3,
+   "mixed": true,
+   "competitors": {
+    "Brand B": 5,
+    "Brand A": 4,
+    "Brand C": 4,
+    "Brand D": 3,
+    "Brand E": 1
+   },
+   "google_rank": null,
+   "fact_flags": [],
+   "sample": "Here are good options for \"social media tool with a shared inbox for comments and DMs\":\n\n- **Brand A**: the best known option, with deep analytics.\n- **Brand E**: cheap, but fewer integrations.\n- **Brand C**: strong reporting for larger teams.\n- **Brand B**: simple scheduling with a free tier."
+  },
+  {
+   "prompt": "social media tool with a shared inbox for comments and DMs",
+   "engine": "GEMINI",
+   "runs": 5,
+   "mentioned": 2,
+   "cited": 1,
+   "first": 1,
+   "avg_rank": 1.5,
+   "mixed": true,
+   "competitors": {
+    "Brand A": 3,
+    "Brand C": 3,
+    "Brand B": 2,
+    "Brand D": 2,
+    "Brand E": 2
+   },
+   "google_rank": null,
+   "fact_flags": [],
+   "sample": "Here are good options for \"social media tool with a shared inbox for comments and DMs\":\n\n- **Brand D**: visual planner, popular with creators.\n- **Brand A**: the best known option, with deep analytics.\n- **Brand E**: cheap, but fewer integrations."
+  },
+  {
+   "prompt": "social media tool with a shared inbox for comments and DMs",
+   "engine": "GOOGLE",
+   "runs": 5,
+   "mentioned": 1,
+   "cited": 0,
+   "first": 0,
+   "avg_rank": 3.0,
+   "mixed": true,
+   "competitors": {
+    "Brand B": 5,
+    "Brand A": 4,
+    "Brand D": 4,
+    "Brand C": 3
+   },
+   "google_rank": 5,
+   "fact_flags": [],
+   "sample": "Here are good options for \"social media tool with a shared inbox for comments and DMs\":\n\n- **Brand A**: the best known option, with deep analytics.\n- **Brand B**: simple scheduling with a free tier."
+  }
+ ],
+ "gaps": [
+  {
+   "url": "https://brandb.example/blog/best-schedulers",
+   "host": "brandb.example",
+   "times_cited": 42,
+   "engines": {
+    "CHATGPT": 13,
+    "GEMINI": 14,
+    "GOOGLE": 15
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "missing you",
+   "competitors_on_page": [
+    "Brand A",
+    "Brand B"
+   ]
+  },
+  {
+   "url": "https://reviewhub.example/best-social-media-schedulers",
+   "host": "reviewhub.example",
+   "times_cited": 39,
+   "engines": {
+    "CHATGPT": 14,
+    "GEMINI": 13,
+    "GOOGLE": 12
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "missing you",
+   "competitors_on_page": [
+    "Brand A",
+    "Brand B",
+    "Brand C"
+   ]
+  },
+  {
+   "url": "https://growthdesk.example/social-media-tools-for-agencies",
+   "host": "growthdesk.example",
+   "times_cited": 37,
+   "engines": {
+    "CHATGPT": 12,
+    "GEMINI": 14,
+    "GOOGLE": 11
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "missing you",
+   "competitors_on_page": [
+    "Brand A",
+    "Brand B",
+    "Brand D"
+   ]
+  },
+  {
+   "url": "https://smbguide.example/social-media-on-a-budget",
+   "host": "smbguide.example",
+   "times_cited": 31,
+   "engines": {
+    "CHATGPT": 9,
+    "GEMINI": 11,
+    "GOOGLE": 11
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "missing you",
+   "competitors_on_page": [
+    "Brand B",
+    "Brand C"
+   ]
+  },
+  {
+   "url": "https://forum.example/thread/which-scheduler",
+   "host": "forum.example",
+   "times_cited": 31,
+   "engines": {
+    "CHATGPT": 12,
+    "GEMINI": 11,
+    "GOOGLE": 8
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "could not read",
+   "competitors_on_page": []
+  },
+  {
+   "url": "https://marketingnotes.example/social-inbox-tools-compared",
+   "host": "marketingnotes.example",
+   "times_cited": 31,
+   "engines": {
+    "CHATGPT": 13,
+    "GEMINI": 12,
+    "GOOGLE": 6
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "missing you",
+   "competitors_on_page": [
+    "Brand B",
+    "Brand E"
+   ]
+  },
+  {
+   "url": "https://saasradar.example/cheap-social-media-tools",
+   "host": "saasradar.example",
+   "times_cited": 30,
+   "engines": {
+    "CHATGPT": 10,
+    "GEMINI": 7,
+    "GOOGLE": 13
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "mentions you",
+   "competitors_on_page": [
+    "Brand C",
+    "Brand D"
+   ]
+  },
+  {
+   "url": "https://toolguide.example/agency-social-tools",
+   "host": "toolguide.example",
+   "times_cited": 30,
+   "engines": {
+    "CHATGPT": 10,
+    "GEMINI": 9,
+    "GOOGLE": 11
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "mentions you",
+   "competitors_on_page": [
+    "Brand A",
+    "Brand D"
+   ]
+  },
+  {
+   "url": "https://creatorweekly.example/tools-we-use",
+   "host": "creatorweekly.example",
+   "times_cited": 29,
+   "engines": {
+    "CHATGPT": 7,
+    "GEMINI": 9,
+    "GOOGLE": 13
+   },
+   "prompts": [
+    "best social media scheduling tool for small agencies",
+    "best social media tool for posting to many accounts at once",
+    "cheapest social media management tool with a client approval workflow",
+    "is Acme Social good for agencies",
+    "social media tool with a shared inbox for comments and DMs"
+   ],
+   "status": "missing you",
+   "competitors_on_page": [
+    "Brand A",
+    "Brand E"
+   ]
+  }
+ ],
+ "gsc": {
+  "file": "Queries.csv",
+  "periods": [
+   "Last 3 months",
+   "Previous 3 months"
+  ],
+  "queries": [
+   {
+    "query": "social media scheduler for agencies",
+    "clicks_now": 120.0,
+    "clicks_before": 210.0,
+    "change_pct": -43,
+    "pos_now": 4.1,
+    "pos_before": 4.3,
+    "impr_now": 5400.0,
+    "impr_before": 5200.0
+   },
+   {
+    "query": "what is a social inbox",
+    "clicks_now": 40.0,
+    "clicks_before": 95.0,
+    "change_pct": -58,
+    "pos_now": 2.0,
+    "pos_before": 2.2,
+    "impr_now": 3100.0,
+    "impr_before": 3300.0
+   },
+   {
+    "query": "bulk schedule instagram posts",
+    "clicks_now": 22.0,
+    "clicks_before": 60.0,
+    "change_pct": -63,
+    "pos_now": 6.4,
+    "pos_before": 6.0,
+    "impr_now": 2600.0,
+    "impr_before": 2500.0
+   }
+  ]
+ }
+}
