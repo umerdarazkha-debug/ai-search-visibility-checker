@@ -173,6 +173,10 @@ Make one config file per brand and pass it with `--config` to both `run.py` and 
 
 Answer data comes from the [querying.ai](https://querying.ai) API. AnswerCheck is not affiliated with OpenAI, Google or querying.ai.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. If you'd like me to check how ChatGPT, Gemini, Perplexity and Google AI Overviews describe your business, see the [AI Search Visibility Audit](https://umerdarazkha-debug.github.io/#audit).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
